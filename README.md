@@ -100,12 +100,12 @@ S04 и S08 обозначают конфигурации трубок:
 
 ## 3. Что имеется из программных материалов
 
-Переданы две Arduino-прошивки:
+В проектной истории упоминаются две Arduino-прошивки:
 
 - IntegratedController.ino;
 - Crop Steering Firmware.ino
 
-Они являются исходным материалом для дальнейшей интеграции.
+**Статус исходников в Git:** на текущем снимке репозитория эти файлы отсутствуют. Они перечислены как внешний исходный материал, но не могут считаться частью текущего buildable проекта. До реализации необходимо добавить фактические версии исходников, указать целевую плату/MCU, зависимости, pin map и воспроизводимую инструкцию сборки.
 
 Из них можно использовать следующие методики и программные принципы:
 
@@ -524,3 +524,26 @@ Q = V / t
 5. [Thermo Fisher — обслуживание и хранение pH-электродов](https://documents.thermofisher.com/TFS-Assets/LPD/Product-Information/pH-Electrode-Maintenance-Cleaning-AN-PHELEMAINT-EN.pdf)
 
 **Статус документа: PRELIMINARY ENGINEERING AUDIT v0.1 — исходные данные и методики определены; электрическая схема, гидравлическая конфигурация и эксплуатационные параметры требуют согласования и проверки.**
+
+
+## 14. Структура инженерной документации
+
+Актуальная документация собрана в каталоге [docs](docs/README.md).
+
+- [Project Baseline and Decision Register](docs/engineering/PROJECT_BASELINE_AND_DECISIONS.md) — инвентаризация, evidence classes, принятые решения, неизвестные аппаратные параметры и release gates.
+- [Measurement Models and Provenance](docs/engineering/MEASUREMENT_MODELS_AND_PROVENANCE.md) — измерительные модели pH/EC, температурная компенсация, формулы калибровки и первоисточники.
+- [Kamoer Pump Dosing / PRIME / Calibration](docs/engineering/KAMOER_PUMP_DOSING_PRIME_CALIBRATION.md) — расчёт времени дозирования, PRIME, dead volume, индивидуальная калибровка и pump safety.
+- [Firmware Architecture and Safety Contract](docs/firmware/FIRMWARE_ARCHITECTURE.md) — целевая архитектура прошивки, состояния, interlocks, telemetry contract и требования к безопасной реализации.
+- [Calibration Record Templates](docs/calibration/CALIBRATION_RECORD_TEMPLATES.md) — формы записи калибровок pH, EC, каждого насоса и фактической дозы.
+- [Verification and Acceptance Plan](docs/validation/VERIFICATION_AND_ACCEPTANCE_PLAN.md) — план испытаний измерительных каналов, помех, насосов, отказов и критерии допуска.
+
+## 15. Статус реализации
+
+Текущая версия репозитория содержит инженерные требования и расчётные документы, но не содержит исходников контроллера и доказательств прохождения аппаратных испытаний. Поэтому:
+- firmware implementation: NOT PRESENT IN CURRENT TREE;
+- pH/EC calibration coefficients: NOT RECORDED;
+- per-pump flow coefficients: NOT RECORDED;
+- sensor interaction tests: NOT EXECUTED / NOT EVIDENCED;
+- automatic dosing: NOT RELEASED.
+
+Эти статусы не являются дефектом документации: они явно отделяют подготовленную инженерную базу от ещё не выполненной физической интеграции.
