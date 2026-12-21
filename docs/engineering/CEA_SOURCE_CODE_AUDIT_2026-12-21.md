@@ -81,12 +81,12 @@ In `chemistry_engine.py`, `reverse_transform(target_ppm, element_percent, volume
 m_g=\frac{\Delta C_{mg/L}\cdot V_L}{10w}
 \]
 
-The function's documentation calls the result g/L, and `recipe_engine.py` stores it in a field named `dose_g_per_l`. The forward calculation then interprets that total mass as a per-litre dose.
+The function's documentation calls the result g/L, and `recipe_engine.py` stores it in a field named `dose_g_per_l`. The forward calculation uses the same field in two different unit contexts: the elemental ppm path treats it as total grams for the tank, while the ion path treats it as g/L.
 
 For 150 mg/L N, 13.7% N product, and a 10 L tank:
 - required product concentration = 1.09489 g/L;
 - required total product mass = 10.9489 g;
-- the source solver returns the total mass but then treats it as g/L.
+- the source solver returns total product mass in grams while the result field and documentation claim g/L.
 
 The forward path is internally inconsistent:
 - the elemental ppm path treats `dose` as total product mass in grams and divides the resulting element mass by `volume_l`;
