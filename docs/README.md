@@ -20,6 +20,8 @@ This directory contains engineering specifications, calculation provenance, cali
 
 - [Verification and acceptance plan](validation/VERIFICATION_AND_ACCEPTANCE_PLAN.md) — staged inspection, sensor interaction, pump tests, fault injection, and release criteria.
 
+- [Imported CEA Evidence Reconciliation](engineering/IMPORTED_CEA_EVIDENCE_RECONCILIATION.md) — reconciliation of imported CEA firmware/backend evidence, 24-field protocol lineage, nutrient schedule widget, pump source data, and external agronomy references.
+
 ## Status convention
 
 Documents may define a design or test plan without proving implementation. A feature is marked VERIFIED only when a test record identifies the exact hardware, firmware commit, procedure, acceptance criterion, and observed result.
