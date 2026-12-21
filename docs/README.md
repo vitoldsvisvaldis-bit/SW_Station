@@ -7,6 +7,7 @@ This directory contains engineering specifications, calculation provenance, cali
 - [Project baseline and decision register](engineering/PROJECT_BASELINE_AND_DECISIONS.md) — confirmed inventory, evidence classes, design decisions, open hardware inputs, and release gates.
 - [Measurement models and provenance](engineering/MEASUREMENT_MODELS_AND_PROVENANCE.md) — pH, Nernst slope, SEN0244 polynomial, EC temperature compensation, TDS conversion, calibration equations, and source references.
 - [Kamoer pump dosing, PRIME, and calibration](engineering/KAMOER_PUMP_DOSING_PRIME_CALIBRATION.md) — pump flow model, line state, dead volume, calibration, and pump safety notes.
+- [CEA source-code audit and reusable calculations](engineering/CEA_SOURCE_CODE_AUDIT_2026-12-21.md) — review of uploaded firmware/nutrient-calculator sources, rejected model defects, and the isolated reference math module.
 
 ## Firmware
 
@@ -20,7 +21,7 @@ This directory contains engineering specifications, calculation provenance, cali
 
 - [Verification and acceptance plan](validation/VERIFICATION_AND_ACCEPTANCE_PLAN.md) — staged inspection, sensor interaction, pump tests, fault injection, and release criteria.
 
-- [Imported CEA Evidence Reconciliation](engineering/IMPORTED_CEA_EVIDENCE_RECONCILIATION.md) — reconciliation of imported CEA firmware/backend evidence, 24-field protocol lineage, nutrient schedule widget, pump source data, and external agronomy references.
+- [Imported CEA Evidence Reconciliation](engineering/IMPORTED_CEA_EVIDENCE_RECONCILIATION.md) — historical reconciliation of prior CEA firmware/backend evidence, nutrient-widget, pump source data, and external agronomy references. For the post-upload source snapshot and code audit, use the new CEA source-code audit linked above.
 
 ## Status convention
 
