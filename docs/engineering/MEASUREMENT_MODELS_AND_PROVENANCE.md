@@ -17,10 +17,10 @@ N_{ADC} \in [0,2^N-1]
 \]
 
 \[
-U_{IN} = \frac{N_{ADC}}{2^N-1} U_{REF}
+U_{IN} = \frac{N_{ADC}}{2^N} U_{REF}
 \]
 
-The denominator convention must match the target MCU's ADC transfer function and the implementation used during calibration. For a nominal 10-bit converter the code range is 0..1023; using 1024 as a scale factor is common in embedded code but introduces a small endpoint convention difference. Do not mix conversion conventions between calibration and runtime.
+For a 10-bit ADC this is N_ADC × U_REF / 1024, matching the conversion convention used by the DFRobot GravityTDS library. The maximum code is 1023, so the converted value for that code is one quantization step below U_REF. Some applications instead map the maximum code exactly to U_REF by dividing by (2^N − 1). Either convention can be used only if it matches the target ADC model and is kept identical during calibration and runtime.
 
 Record:
 - ADC resolution and reference source;
