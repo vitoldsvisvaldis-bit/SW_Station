@@ -532,6 +532,7 @@ Q = V / t
 
 - [Project Baseline and Decision Register](docs/engineering/PROJECT_BASELINE_AND_DECISIONS.md) — инвентаризация, evidence classes, принятые решения, неизвестные аппаратные параметры и release gates.
 - [Measurement Models and Provenance](docs/engineering/MEASUREMENT_MODELS_AND_PROVENANCE.md) — измерительные модели pH/EC, температурная компенсация, формулы калибровки и первоисточники.
+- [Imported CEA Evidence Reconciliation](docs/engineering/IMPORTED_CEA_EVIDENCE_RECONCILIATION.md) — импортированные CEA firmware/backend сведения, аудит nutrient-widget, сверка насосных спецификаций и внешние агрономические источники.
 - [Kamoer Pump Dosing / PRIME / Calibration](docs/engineering/KAMOER_PUMP_DOSING_PRIME_CALIBRATION.md) — расчёт времени дозирования, PRIME, dead volume, индивидуальная калибровка и pump safety.
 - [Firmware Architecture and Safety Contract](docs/firmware/FIRMWARE_ARCHITECTURE.md) — целевая архитектура прошивки, состояния, interlocks, telemetry contract и требования к безопасной реализации.
 - [Calibration Record Templates](docs/calibration/CALIBRATION_RECORD_TEMPLATES.md) — формы записи калибровок pH, EC, каждого насоса и фактической дозы.
