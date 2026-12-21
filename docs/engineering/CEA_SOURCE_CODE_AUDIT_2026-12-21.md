@@ -65,7 +65,7 @@ is a useful formal charge-balance primitive when the species list, charges, and 
 
 ### 3.3 Typed measurement metadata
 
-The CEA sensor-pipeline design usefully separates sensor identity, raw value, calibrated value, unit, timestamp, calibration identifier, quality status, and sequence metadata. SW_Station already defines similar fields in its firmware architecture. The concept is retained; the CEA implementation is not imported directly.
+The CEA sensor-pipeline design usefully separates sensor identity, raw value, calibrated value, unit, timestamp, calibration identifier, quality status, and sequence metadata. SW_Station already defines similar fields in its firmware architecture. The concept is retained; the CEA implementation is not imported directly. In the inspected file, both `SensorCalibration.to_dict()` and `SensorFrame.to_dict()` call `asdict()`, but the module imports only `dataclass` and `field`; `asdict` is missing, so those serialization methods raise `NameError`.
 
 ### 3.4 Stock A/B separation
 
@@ -88,7 +88,11 @@ For 150 mg/L N, 13.7% N product, and a 10 L tank:
 - required total product mass = 10.9489 g;
 - the source solver returns the total mass but then treats it as g/L.
 
-That causes a factor-of-10 overstatement in the forward calculation for this 10 L example. The source test expects 10.95 while labelling it g/L, so the test preserves the unit defect.
+The forward path is internally inconsistent:
+- the elemental ppm path treats `dose` as total product mass in grams and divides the resulting element mass by `volume_l`;
+- the ion path passes the same `dose` to `IonSolver.dissociate_fertilizer()`, which treats grams as a per-litre concentration and does not divide by `volume_l`.
+
+For the 10 L example, the elemental ppm result can be numerically correct if 10.9489 is interpreted as total grams, while the ion molarity is 10 times too high. Conversely, if a caller supplies the field as its documented g/L value, the elemental ppm path is low by the tank-volume factor. Therefore neither the full forward result nor its predicted EC / ionic balance is reliable for volumes above 1 L without a corrected quantity contract. The source test expects 10.95 but labels it g/L, preserving the ambiguity. In addition, `test_ec_model.py` contains a test call to `estimate_ec_from_ec()`, which is not implemented; the runner comments that test out. Other EC assertions check only that a value is numeric, not that it matches a dimensional reference vector.
 
 ### 4.2 EC unit scaling
 
