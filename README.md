@@ -8,6 +8,7 @@
 - [Формулы и алгоритмы](docs/ru/03_FORMULAS_RU.md)
 - [Порядок инженерной работы и приёмка](docs/ru/04_EXECUTION_AND_ACCEPTANCE_RU.md)
 - [Открытые вопросы и блокирующие решения](docs/ru/05_OPEN_ITEMS_RU.md)
+- [Аудит ошибок и roadmap улучшений](docs/ru/06_ROADMAP_RU.md)
 
 ## Статус реализации
 
