@@ -1,9 +1,9 @@
 # SW_Station — Project Baseline and Decision Register
 
 **Document status:** Engineering baseline / controlled working document  
-**Version:** 1.0  
+**Version:** 1.1  
 **Scope:** Measurement and liquid-dosing subsystem  
-**Repository baseline:** main, commit 9b01a673887683e852f767084d3789290e9bd930
+**Repository baseline at 2026-12-21 audit:** main, commit 85c03aa42ed4e4be082177e6e2e8d4d5a80da142
 
 ## 1. Purpose
 
