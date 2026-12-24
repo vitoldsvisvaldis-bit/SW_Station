@@ -528,6 +528,8 @@ Q = V / t
 
 ## 14. Структура инженерной документации
 
+- [Greenhouse CPS System Architecture (RU)](docs/engineering/CEA_GREENHOUSE_CPS_SYSTEM_ARCHITECTURE_RU.md) — целевая архитектура полной тепличной системы: вода, раствор, аэропоника, дренаж, климат, свет, локальная автоматика и Edge/Server.
+
 Актуальная документация собрана в каталоге [docs](docs/README.md).
 
 - [Project Baseline and Decision Register](docs/engineering/PROJECT_BASELINE_AND_DECISIONS.md) — инвентаризация, evidence classes, принятые решения, неизвестные аппаратные параметры и release gates.
