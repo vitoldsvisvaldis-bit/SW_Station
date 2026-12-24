@@ -1,10 +1,11 @@
 # SW_Station Documentation
 
-This directory contains engineering specifications, calculation provenance, calibration records, and verification procedures for the SW_Station measurement and dosing subsystem.
+This directory contains the SW_Station engineering baseline: system architecture, measurement models, calculation provenance, firmware contracts, calibration records, and verification procedures.
 
 ## Engineering
 
 - [Greenhouse CPS System Architecture (RU)](engineering/CEA_GREENHOUSE_CPS_SYSTEM_ARCHITECTURE_RU.md) — общая архитектура водоподготовки, раствора, аэропоники, дренажа, климата, освещения, локальных контроллеров, Edge/Server, телеметрии и отказоустойчивости.
+- [Engineering Principles and Working Method (RU)](engineering/ENGINEERING_PRINCIPLES_AND_METHOD_RU.md) — краткие принципы расчётов, измерений, лабораторной дисциплины, управления CPS и доказательной проверки.
 
 - [Project baseline and decision register](engineering/PROJECT_BASELINE_AND_DECISIONS.md) — confirmed inventory, evidence classes, design decisions, open hardware inputs, and release gates.
 - [Measurement models and provenance](engineering/MEASUREMENT_MODELS_AND_PROVENANCE.md) — pH, Nernst slope, SEN0244 polynomial, EC temperature compensation, TDS conversion, calibration equations, and source references.
