@@ -4,6 +4,8 @@ This directory contains engineering specifications, calculation provenance, cali
 
 ## Engineering
 
+- [Greenhouse CPS System Architecture (RU)](engineering/CEA_GREENHOUSE_CPS_SYSTEM_ARCHITECTURE_RU.md) — общая архитектура водоподготовки, раствора, аэропоники, дренажа, климата, освещения, локальных контроллеров, Edge/Server, телеметрии и отказоустойчивости.
+
 - [Project baseline and decision register](engineering/PROJECT_BASELINE_AND_DECISIONS.md) — confirmed inventory, evidence classes, design decisions, open hardware inputs, and release gates.
 - [Measurement models and provenance](engineering/MEASUREMENT_MODELS_AND_PROVENANCE.md) — pH, Nernst slope, SEN0244 polynomial, EC temperature compensation, TDS conversion, calibration equations, and source references.
 - [Kamoer pump dosing, PRIME, and calibration](engineering/KAMOER_PUMP_DOSING_PRIME_CALIBRATION.md) — pump flow model, line state, dead volume, calibration, and pump safety notes.
