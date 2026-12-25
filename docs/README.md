@@ -5,6 +5,7 @@ This directory contains the SW_Station engineering baseline: system architecture
 ## Engineering
 
 - [Greenhouse CPS System Architecture (RU)](engineering/CEA_GREENHOUSE_CPS_SYSTEM_ARCHITECTURE_RU.md) — общая архитектура водоподготовки, раствора, аэропоники, дренажа, климата, освещения, локальных контроллеров, Edge/Server, телеметрии и отказоустойчивости.
+- [Integrated Shrimp–Compute–Aeroponics Thermal System (RU)](engineering/INTEGRATED_SHRIMP_COMPUTE_AEROPONICS_THERMAL_SYSTEM_CONCEPT_RU.md) — концепт общей тепловой инфраструктуры для аквакультуры креветки, серверной и аэропоники с изолированными жидкостными контурами, теплообменниками и термоаккумуляцией; не валидирован.
 - [Engineering Principles and Working Method (RU)](engineering/ENGINEERING_PRINCIPLES_AND_METHOD_RU.md) — краткие принципы расчётов, измерений, лабораторной дисциплины, управления CPS и доказательной проверки.
 
 - [Project baseline and decision register](engineering/PROJECT_BASELINE_AND_DECISIONS.md) — confirmed inventory, evidence classes, design decisions, open hardware inputs, and release gates.
